@@ -2,6 +2,17 @@
 
 [![certify.yml](https://github.com/BenFrohman/r3-biot-savart-stream/actions/workflows/certify.yml/badge.svg?branch=main)](https://github.com/BenFrohman/r3-biot-savart-stream/actions/workflows/certify.yml)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47162051951-97656246/](certificates/kernel-certificate-run47162051951-97656246/) holds the unmodified CI artifact from [run 47162051951](https://github.com/BenFrohman/r3-biot-savart-stream/actions/runs/47162051951) on commit `97656246` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.30.0-rc1`
+- `Build completed successfully (8269 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 62 theorems in 4 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 5 of 5 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43937843288) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `a823271`, `leanprover/lean4:v4.30.0-rc1`. `lake build` passes; the sorry/axiom scan finds 0 hits; **62 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 5 of 5 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/r3-biot-savart-stream/actions/runs/43937843288)).
@@ -71,3 +82,9 @@ Cite this work with [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this reposito
 ## License and attribution
 
 This work is licensed under the Apache License 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). Any use, reproduction, or redistribution, in whole or in part, must retain the NOTICE file and credit Benjamin Stanley Frohman as the author. If you use this work in a publication, please cite it (see [CITATION.cff](CITATION.cff) / the Zenodo DOI).
+
+## Zenodo records: current versions
+
+Zenodo records cited above or linking to this repository, with their concept DOI and the current version on Zenodo. Version DOIs cited elsewhere in this README for a specific earlier version are left as they were.
+
+- Verification Certificate for the Lean 4 Development: r3-biot-savart-stream: concept DOI (all versions) [10.5281/zenodo.23905379](https://doi.org/10.5281/zenodo.23905379); current version v1.0.1.1 (2026-11-02) [10.5281/zenodo.23905424](https://doi.org/10.5281/zenodo.23905424).
