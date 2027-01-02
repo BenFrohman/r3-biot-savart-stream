@@ -1,5 +1,7 @@
 # r3-biot-savart-stream
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23905424.svg)](https://doi.org/10.5281/zenodo.23905424)
+
 [![certify.yml](https://github.com/BenFrohman/r3-biot-savart-stream/actions/workflows/certify.yml/badge.svg?branch=main)](https://github.com/BenFrohman/r3-biot-savart-stream/actions/workflows/certify.yml)
 
 ## Current official CI kernel certificate
